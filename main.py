@@ -5,7 +5,7 @@ import os
 EXCUSE = (
     "Sorry, I saw you waving, but the satnav had just said "
     "'continue straight' in her calmest voice, and after nine years "
-    "I still don't argue with her in front of passengers."
+    "and 40,000 miles I still don't argue with her in front of passengers."
 )
 
 
