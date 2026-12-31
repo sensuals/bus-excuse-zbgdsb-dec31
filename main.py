@@ -1,4 +1,4 @@
-"""Write the bus's one-sentence excuse to /output/entry.txt."""
+"""The bus explains itself, in one sentence, to /output/entry.txt."""
 
 import os
 
@@ -12,6 +12,7 @@ EXCUSE = (
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        assert 1 <= len(EXCUSE) <= 280
         fh.write(EXCUSE)
 
 
